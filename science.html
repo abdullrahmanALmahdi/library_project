@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>قسم العلوم</title>
+
+<style>
+body {
+    font-family: sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    direction: rtl;
+}
+
+.book-list {
+    max-width: 700px;
+    margin: auto;
+}
+
+.book {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    gap: 15px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.book img {
+    width: 120px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.book-info h3 {
+    margin: 0;
+    font-size: 20px;
+    color: #222;
+}
+
+.book-info p {
+    margin: 6px 0;
+    color: #444;
+}
+.book-buttons {
+    margin-top: 10px;
+}
+
+.borrow-btn, .return-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+}
+
+.borrow-btn {
+    background: #16a34a; /* أخضر */
+}
+
+.borrow-btn:hover {
+    background: #118037;
+}
+
+.return-btn {
+    background: #dc2626; /* أحمر */
+}
+
+.return-btn:hover {
+    background: #b71c1c;
+}
+</style>
+
+
+
+</head>
+<body>
+
+<h2 style="text-align:center;">📚 كتب قسم العلوم</h2>
+
+<div class="book-list">
+
+    <div class="book">
+        <img src="images/book1.jpg" alt="Book Image">
+        <div class="book-info">
+            <h3>اسم الكتاب هنا</h3>
+            <p>✍ المؤلف: اسم المؤلف</p>
+            <p>📘 التصنيف: العلوم</p>
+            <p>🔢 ISBN: xxxxxxxxx</p>
+        </div>
+        <div class="book-buttons">
+            <button class="borrow-btn">استعارة</button>
+            <button class="return-btn">إرجاع</button>
+        </div>
+
+    </div>
+
+ 
+
+
+
+
+</div>
+
+</body>
+</html>
